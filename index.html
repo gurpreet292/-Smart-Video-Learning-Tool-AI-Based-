@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Smart Video Learning Tool (MVP)</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1>Smart Video Learning Tool — MVP</h1>
+			<p>Paste a YouTube URL and get a summary, key points, and 10 quiz questions (stubbed).</p>
+		</header>
+
+		<main class="container">
+			<form id="videoForm">
+				<input id="videoUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." required />
+				<button id="processBtn" type="submit">Process Video</button>
+			</form>
+
+			<section id="output">
+				<div class="card" id="summaryCard">
+					<h2>Summary</h2>
+					<div id="summary">—</div>
+				</div>
+
+				<div class="card" id="keyPointsCard">
+					<h2>Key Points</h2>
+					<ul id="keyPoints"></ul>
+				</div>
+
+				<div class="card" id="quizCard">
+					<h2>Quiz (10 questions)</h2>
+					<div id="quiz"></div>
+				</div>
+			</section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
